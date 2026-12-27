@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
+    "ip": "rz.hovanodes.com:25656",
+    "port": 25656,
     "version": "",
     "try-creative": false
   },
